@@ -2,8 +2,6 @@
 
 I’m finishing my MBA at KAIST and making the move from enterprise sales into HR.
 
-## What happens after an employee survey?
-
 I remember filling out Tell Dell and hearing my manager share the survey results. I was less sure what changed afterward. If I’d been the one presenting those results, what would I have suggested?
 
 I explored that question using 715 survey responses from an online education company. In May 2024, 36 respondents felt supported by their managers but gave a neutral or negative answer when asked if they’d recommend the company to a friend. Only five of them saw a chance to grow there.
