@@ -1,17 +1,23 @@
-# Seoyoung Yi | HR Portfolio
+# Hi, I’m Seoyoung Yi
 
-## People Analytics · Employee Survey Analysis
+I’m finishing my MBA at KAIST and making the move from enterprise sales into HR.
 
-[**One-page HR report (PDF)**](https://github.com/poping0228-hub/employee-advocacy-analysis/blob/main/reports/Employee_Advocacy.pdf) · [Jupyter notebook](https://github.com/poping0228-hub/employee-advocacy-analysis/blob/main/employee_advocacy.ipynb) · [Excel workbook](https://github.com/poping0228-hub/employee-advocacy-analysis/blob/main/reports/Employee_Survey.xlsx)
+## What happens after an employee survey?
 
-After taking the Tell Dell survey, I wondered how managers chose what to act on. I explored that question using **715 responses** from four surveys at an online education company.
+I remember filling out Tell Dell and hearing my manager share the survey results. I was less sure what changed afterward. If I’d been the one presenting those results, what would I have suggested?
 
-Among employees who felt supported by their managers in May 2024, **70.6%** of those who would recommend the company saw room to grow, compared with **13.9%** of those who were neutral or disagreed. I proposed a two-team pilot with mentored assignments and a follow-up survey after 90 days.
+I explored that question using 715 survey responses from an online education company. In May 2024, 36 respondents felt supported by their managers but gave a neutral or negative answer when asked if they’d recommend the company to a friend. Only five of them saw a chance to grow there.
 
-## HR Technology · KCB Career Studio
+I proposed that managers on two teams help each employee pick a skill and find a project where they could practice it with a mentor. After 90 days, I’d check how many people actually got that chance.
 
-[**One-page case study (PDF)**](https://github.com/poping0228-hub/kcb-career-studio-report/blob/main/KCB_Career_Studio.pdf)
+[Read my one-page report](https://github.com/poping0228-hub/employee-advocacy-analysis/blob/main/reports/Employee_Advocacy.pdf) · [Explore the notebook](https://github.com/poping0228-hub/employee-advocacy-analysis/blob/main/employee_advocacy.ipynb) · [Open the Excel workbook](https://github.com/poping0228-hub/employee-advocacy-analysis/blob/main/reports/Employee_Survey.xlsx)
 
-As the backend developer on a three-person team at KAIST, I built a Node.js service that checks AI-written résumés against applicants’ records and requires their approval before PDF export.
+## KCB Career Studio
 
-In one test with a fictional applicant, the reviewer accepted two supported statements and flagged a third. The draft credited the applicant with building a chatbot model, while the records showed testing work. **The backend blocked approval** until the applicant could revise the claim or supply evidence.
+One word can change a résumé. Did the applicant *test* the chatbot or *build* it?
+
+Two classmates and I built a tool that checks AI-written résumés against the applicant’s own records. I wrote the Node.js backend.
+
+To test it, we gave a fictional applicant credit for building a chatbot they’d only tested. The AI flagged the mismatch, and my code blocked approval until the applicant could revise the claim or back it up.
+
+[Read the one-page case study](https://github.com/poping0228-hub/kcb-career-studio-report/blob/main/KCB_Career_Studio.pdf)
